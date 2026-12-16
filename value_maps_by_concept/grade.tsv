@@ -4,11 +4,16 @@ unharmonized value	harmonized value
 3	High Grade G3
 4	Anaplastic
 g1	Low Grade G1
+g1 low grade	Low Grade G1
 g2	Intermediate Grade G2
+g2 intermediate grade	Intermediate Grade G2
 g3	High Grade G3
+g3 high grade	High Grade G3
 g4	Anaplastic
+g4 anaplastic	Anaplastic
 gb	Borderline GB
 gx	null
+gx grade cannot be assessed	null
 high	High Grade G3
 high grade	High Grade G3
 intermediate grade	Intermediate Grade G2
